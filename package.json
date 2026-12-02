@@ -56,7 +56,7 @@
     "@drawcall/uikitml": "0.1.8",
     "@eslint/js": "^9.39.2",
     "@iwsdk/cli": "1.1.0-rc.2",
-    "@iwsdk/reference": "1.1.0-rc.2",
+    "@iwsdk/reference": "1.2.0",
     "@iwsdk/vite-plugin-dev": "1.1.0-rc.2",
     "@types/node": "^24.10.0",
     "@types/three": "^0.185.0",
